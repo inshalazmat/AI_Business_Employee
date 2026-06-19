@@ -1,0 +1,38 @@
+# Sensitive credentials
+credentials
+*.env
+.env.*
+
+# Logs and temp
+orchestrator.log
+Logs/*.json
+temp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Playwright browser downloads
+whatsapp_watch/
+ms-playwright/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Ralph state (auto-generated)
+ralph_state.json
+
+# Queued operations (auto-generated)
+queued_operations.json
+
+# Demo artifacts
+demo_commands.md
+Briefings/*.md
+Done/*.md
+Needs_Action/*.md
+Plans/*.md
+
+# Backups
+*.bak
+*.bak.*
