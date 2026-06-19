@@ -134,6 +134,8 @@ AI_Employee_Vault/
 
 **Inshal Azmat**
 
+[LinkedIn](https://www.linkedin.com/in/inshal-azmat-086589387/)
+
 ---
 
 ## License
